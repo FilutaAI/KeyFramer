@@ -1,0 +1,5 @@
+nicegui[highcharts]
+numpy
+opencv-python
+scikit-image
+pytubefix

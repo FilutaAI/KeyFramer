@@ -231,10 +231,24 @@ If you have direct access to this repository, feel free to make modifications an
 
 G. Michael Youngblood, [Filuta AI, Inc](https://filuta.ai).
 
+## Funding
+
+<p>
+  <img src="assets/funding/twist-logo.png" alt="TWIST programme" height="64">
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/funding/mpo-logo.png" alt="Ministry of Industry and Trade of the Czech Republic" height="72">
+</p>
+
+KeyFramer was released as a standalone tool within project No. FY01010074 "Self-Service AI Planning Agents", implemented with financial support from the state budget of the Czech Republic through the Ministry of Industry and Trade under the TWIST programme. It builds on an earlier Filuta AI research tool that predates the project.
+
+KeyFramer byl vydán jako samostatný nástroj v rámci projektu č. FY01010074 „Samoobslužní AI plánovací agenti“, který je realizován za finanční podpory z prostředků státního rozpočtu prostřednictvím Ministerstva průmyslu a obchodu v programu TWIST. Navazuje na dřívější výzkumný nástroj Filuta AI z doby před zahájením projektu.
+
+The project is carried out by Filuta AI CZ s.r.o. (beneficiary) and Charles University, Faculty of Mathematics and Physics (participant).
+
 ## License
 
 Filuta AI KeyFramer  
-Copyright 2026 Filuta AI, Inc.  
+Copyright 2026 Filuta AI, Inc. and Filuta AI CZ s.r.o.  
 [MIT License](https://opensource.org/license/mit)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:

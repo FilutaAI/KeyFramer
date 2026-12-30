@@ -1,7 +1,7 @@
 # MIT License
 
 Filuta AI KeyFramer  
-Copyright ©2026 Filuta AI, Inc.  
+Copyright ©2026 Filuta AI, Inc. and Filuta AI CZ s.r.o.  
 [MIT License](https://opensource.org/license/mit)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

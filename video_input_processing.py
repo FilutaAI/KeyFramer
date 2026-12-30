@@ -2,7 +2,8 @@
 # Created by G. Michael Youngblood, Ph.D.
 # This application is a tool for processing video input and generating keyframes.
 #
-# ©2026 Copyright Filuta AI, Inc. All rights reserved.
+# ©2026 Copyright Filuta AI, Inc. and Filuta AI CZ s.r.o. All rights reserved.
+# Released within project No. FY01010074 (TWIST programme), see "Funding" in README.md.
 # Distributed under the MIT License. See LICENSE file in the project root for full license information.
 
 import asyncio
